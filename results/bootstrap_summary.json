@@ -1,0 +1,49 @@
+{
+  "draws": 1000,
+  "grid_cells_per_draw": 27,
+  "additional_cells_per_draw": 3,
+  "adverse_draws_equal_n": 26,
+  "adverse_cells_equal_n": 75,
+  "adverse_cells_equal_budget_sM0": 3,
+  "adverse_draws_equal_budget": {
+    "0": 1,
+    "0.05": 7,
+    "0.1": 139
+  },
+  "adverse_frequency_wilson95_pct": {
+    "equal_sample_size": {
+      "lower": 1.7803938201616334,
+      "upper": 3.782382884268993
+    },
+    "equal_expected_expenditure": {
+      "0": {
+        "lower": 0.01765463706260781,
+        "upper": 0.5642558597957935
+      },
+      "0.05": {
+        "lower": 0.3394868400990765,
+        "upper": 1.4378315465766587
+      },
+      "0.1": {
+        "lower": 11.893638905078909,
+        "upper": 16.18265305757817
+      }
+    }
+  },
+  "common_sM_threshold_percentiles_pct": {
+    "2.5": 8.279499828830048,
+    "50": 12.768372135196767,
+    "97.5": 19.014080671617343
+  },
+  "equal_size_then_equal_budget": {
+    "CC/CC": 266,
+    "CC/J": 337,
+    "J/J": 397
+  },
+  "horizon_25_then_35": {
+    "CC/CC": 453,
+    "J/CC": 167,
+    "J/J": 380
+  },
+  "both_directional_reversals": 142
+}

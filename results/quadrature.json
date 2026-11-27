@@ -1,0 +1,207 @@
+{
+  "distinct_settings": 21717,
+  "relative_tolerance_V": 2e-07,
+  "absolute_tolerance_components_and_logARE": 2e-08,
+  "rules": [
+    {
+      "order": 24,
+      "panel_width": 0.5,
+      "settings_converged": 0
+    },
+    {
+      "order": 48,
+      "panel_width": 0.25,
+      "settings_converged": 21717
+    },
+    {
+      "order": 72,
+      "panel_width": 0.18,
+      "settings_converged": 0
+    },
+    {
+      "order": 104,
+      "panel_width": 0.12,
+      "settings_converged": 0
+    },
+    {
+      "order": 144,
+      "panel_width": 0.08,
+      "settings_converged": 0
+    }
+  ],
+  "largest_relative_difference": {
+    "V_CC": {
+      "difference": 2.238175008797556e-15,
+      "coordinates": {
+        "pi": 0.2,
+        "D": 1.0,
+        "kappa": 0.802,
+        "rho": 0.2,
+        "alpha": 0.5,
+        "Omega": 1.5
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "V_A": {
+      "difference": 5.228907015141096e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.642,
+        "rho": 0.5,
+        "alpha": 1.81,
+        "Omega": 2.2
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "V_B": {
+      "difference": 3.8211654383162124e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.21189861306143742,
+        "rho": 0.4125,
+        "alpha": 1.81,
+        "Omega": 2.35
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "V_J": {
+      "difference": 4.069486796552465e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.3721080316556817,
+        "rho": 0.565,
+        "alpha": 1.81,
+        "Omega": 2.35
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    }
+  },
+  "largest_absolute_difference": {
+    "logARE": {
+      "difference": 4.218847493575595e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.3721080316556817,
+        "rho": 0.565,
+        "alpha": 1.81,
+        "Omega": 2.35
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "mathcal_G": {
+      "difference": 6.0923488476305465e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.642,
+        "rho": 0.5,
+        "alpha": 1.81,
+        "Omega": 2.2
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "mathcal_L_E": {
+      "difference": 5.279630899135412e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.642,
+        "rho": 0.5,
+        "alpha": 1.81,
+        "Omega": 2.2
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "mathcal_L_T": {
+      "difference": 2.917221704408805e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.32258875681746074,
+        "rho": 0.5425,
+        "alpha": 1.81,
+        "Omega": 2.05
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    },
+    "N": {
+      "difference": 4.1945613649119196e-15,
+      "coordinates": {
+        "pi": 0.45,
+        "D": 1.025,
+        "kappa": 0.3721080316556817,
+        "rho": 0.565,
+        "alpha": 1.81,
+        "Omega": 2.35
+      },
+      "coarse_rule": [
+        24,
+        0.5
+      ],
+      "fine_rule": [
+        48,
+        0.25
+      ]
+    }
+  }
+}

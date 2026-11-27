@@ -1,0 +1,35 @@
+{
+  "cutoff85_positive_strength_count": 27,
+  "cutoff85_positive_strength_ARE_range": [
+    1.08794113805379,
+    1.204597488975092
+  ],
+  "cutoff85_common_overhead_pct": 12.794113805379,
+  "conditional_survivor_missingness": {
+    "gamma": 0.4,
+    "strength": 3,
+    "cutoff": 85,
+    "qbar0": 0.9263429760291183,
+    "qbar1": 0.29133614351607245,
+    "class0_share_among_survivors": 0.24403680991253346,
+    "class0_share_among_labelled_survivors": 0.03246354277251339
+  },
+  "gamma_crossing_at_cutoff85_h35_strength3": 0.7034943223931773,
+  "cutoff100_positive_strength_count": 27,
+  "cutoff100_count_ARE_below_one": 3,
+  "cutoff100_count_budget_ARE_above_one": 27,
+  "cutoff85_weak_strength_ranges": {
+    "ARE_at_strength_0.05": {
+      "min": 0.46554635303409997,
+      "max": 0.9056491535076543
+    },
+    "extra_loss_minus_gain": {
+      "min": 0.04615903486319565,
+      "max": 0.5256614748724016
+    },
+    "crossing_strength": {
+      "min": 0.08341288370443539,
+      "max": 0.5447160797516233
+    }
+  }
+}
